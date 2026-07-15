@@ -19,7 +19,7 @@
 
     &-container {
       display: flex;
-      gap: 8px;
+      gap: 2px;
       justify-content: space-between;
       align-items: center;
 
@@ -27,9 +27,21 @@
 
       transition-duration: 0.3s;
 
+      @include on-tablet {
+        gap: 8px;
+      }
+
       &:hover .icon-phone {
         visibility: visible;
-        font-size: 12px;
+        font-size: 5px;
+
+        @include on-tablet {
+          font-size: 10px;
+        }
+
+        @include on-desktop {
+          font-size: 12px;
+        }
       }
     }
 
